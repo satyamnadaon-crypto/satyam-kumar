@@ -1,0 +1,6 @@
+{
+  "name": "Apex Media — Visual Partners for Startups & Founders",
+  "description": "Visual partners for companies, startups, founders & creators building something worth paying attention to. We turn insight, numbers, and story into content built to hold attention.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
